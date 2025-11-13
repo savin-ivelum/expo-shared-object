@@ -1,0 +1,15 @@
+{
+  "platforms": [
+    "apple"
+  ],
+  "apple": {
+    "modules": [
+      "FooModule"
+    ]
+  },
+  "android": {
+    "modules": [
+      "expo.modules.foo.FooModule"
+    ]
+  }
+}

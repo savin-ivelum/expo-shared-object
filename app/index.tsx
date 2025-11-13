@@ -1,6 +1,10 @@
-import { Text, View } from "react-native";
+import { FooView } from "@/modules/foo";
+import FooModule from "@/modules/foo/src/FooModule";
+import { View } from "react-native";
 
 export default function Index() {
+  const bar = new FooModule.Bar("555");
+
   return (
     <View
       style={{
@@ -9,7 +13,7 @@ export default function Index() {
         alignItems: "center",
       }}
     >
-      <Text>Edit app/index.tsx to edit this screen.</Text>
+      <FooView bar={bar} val="123" />
     </View>
   );
 }
